@@ -1,28 +1,28 @@
 {
   "version": 4,
-  "assets": "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1",
+  "assets": "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1",
   "app": "pi-dashboard",
-  "global": "__sveltekit_yophxa",
-  "start": "_app/immutable/entry/start.CIuMJMPC.js",
-  "appEntry": "_app/immutable/entry/app._X0CnT2b.js",
+  "global": "__sveltekit_1rjclz3",
+  "start": "_app/immutable/entry/start.k7OqkiYD.js",
+  "appEntry": "_app/immutable/entry/app.B_dyWWPf.js",
   "styles": [
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/assets/0.CZ--xDRG.css"
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/assets/0.CZ--xDRG.css"
   ],
   "scripts": [
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/vendor/browser-console.js"
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/vendor/browser-console.js"
   ],
   "preloads": [
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/entry/start.CIuMJMPC.js",
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/chunks/CUT3wqgC.js",
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/chunks/Bq346yDx.js",
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/chunks/DHaBCe0R.js",
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/chunks/gvTCtGyd.js",
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/entry/app._X0CnT2b.js",
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/chunks/BWLgdMVd.js",
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/chunks/BRhQaRS9.js",
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/chunks/BmlmTeh6.js",
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/nodes/0.BBo7wd3c.js",
-    "https://yissok.github.io/pi-dashboard-dist/releases/2e1fc7df7e95618ca9af8b1cc7d8eba7004a87c1-45796256382-1/_app/immutable/chunks/CXPpPX5S.js"
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/entry/start.k7OqkiYD.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/chunks/Dmo-enNk.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/chunks/Bq346yDx.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/chunks/DHaBCe0R.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/chunks/CS16VkeB.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/entry/app.B_dyWWPf.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/chunks/BWLgdMVd.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/chunks/BRhQaRS9.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/chunks/BmlmTeh6.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/nodes/0.BBo7wd3c.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/65f3cf9d3906fa6efff314a54fadd01079d04667-47301131544-1/_app/immutable/chunks/CXPpPX5S.js"
   ],
   "social": {
     "title": "Pi Dashboard",
