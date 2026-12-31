@@ -1,0 +1,32 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1",
+  "app": "pi-dashboard",
+  "global": "__sveltekit_77wtjy",
+  "start": "_app/immutable/entry/start.DsHoYd7c.js",
+  "appEntry": "_app/immutable/entry/app.C5ITOt5p.js",
+  "styles": [
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/assets/0.CZ--xDRG.css"
+  ],
+  "scripts": [
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/vendor/browser-console.js"
+  ],
+  "preloads": [
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/entry/start.DsHoYd7c.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/chunks/Day42o_w.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/chunks/Bq346yDx.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/chunks/DHaBCe0R.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/chunks/C71ub8UU.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/entry/app.C5ITOt5p.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/chunks/BWLgdMVd.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/chunks/BRhQaRS9.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/chunks/BmlmTeh6.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/nodes/0.BBo7wd3c.js",
+    "https://yissok.github.io/pi-dashboard-dist/releases/71a5f2cb7ae5dbe975c75c2ab9210f8bc97fd52c-52940172864-1/_app/immutable/chunks/CXPpPX5S.js"
+  ],
+  "social": {
+    "title": "Pi Dashboard",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover"
+}
